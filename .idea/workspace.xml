@@ -4,25 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8cc9d2dd-98cc-4fba-bd4f-42e4000fe0f3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BibliotecaUniversitaria.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/app/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Aluno.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Editora.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Emprestimo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Endereco.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Funcionario.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/Livro.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/model/UnidadeBiblioteca.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/repository/BibliotecaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/br/service/EmprestimoService.java" afterDir="false" />
-    </list>
+    <list default="true" id="8cc9d2dd-98cc-4fba-bd4f-42e4000fe0f3" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -52,7 +34,7 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/helwi/dev/BibliotecaUniversitaria/src/Main.java"
   }
